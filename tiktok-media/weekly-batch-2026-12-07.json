@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "batchWeek": "2026-12-07",
+  "media": [
+    {
+      "path": "tiktok-media/weekly-2026-12-07-leek-potato-soup-v1-tiktok-1080.jpg",
+      "sha256": "251b5c05f8faabf9cf682f25ee68135becf099ab2f36425532335292493fab09",
+      "bytes": 147395
+    },
+    {
+      "path": "tiktok-media/weekly-2026-12-08-discover-lactose-milk-protein-v1.mp4",
+      "sha256": "7f56333a1575c55dad2ece42ec2a59e2e2d555b79740329e83dfe9464ed0a837",
+      "bytes": 112971
+    },
+    {
+      "path": "tiktok-media/weekly-2026-12-09-spinach-mushroom-spaghetti-v1-tiktok-1080.jpg",
+      "sha256": "990bba7481c3f455d5d5265ce3df74ea9c828b52455a19c544944188881c1369",
+      "bytes": 142048
+    },
+    {
+      "path": "tiktok-media/weekly-2026-12-10-discover-meal-prep-v1.mp4",
+      "sha256": "6a7214ef5d5a420d55156fcba3bdb1e9c673a858c182eed6ab789875e2964411",
+      "bytes": 202411
+    },
+    {
+      "path": "tiktok-media/weekly-2026-12-11-roast-chicken-potatoes-v1-tiktok-1080.jpg",
+      "sha256": "be6248e4568823c1a6d0cea9c2171f3708d0a4fdbe3aaae18976b9ba8b611eda",
+      "bytes": 222182
+    },
+    {
+      "path": "tiktok-media/weekly-2026-12-12-discover-winter-walk-v1.mp4",
+      "sha256": "0f13b06f6518cd7e92fa715004ef460b0b0dbbbb1fbb2aa370449caae7d59adb",
+      "bytes": 290619
+    },
+    {
+      "path": "tiktok-media/weekly-2026-12-13-baked-pear-walnut-v1.mp4",
+      "sha256": "78c194410cd3a652ced52d96f3d20095ee4271a2122a7358194d5325893ad531",
+      "bytes": 125459
+    }
+  ]
+}
