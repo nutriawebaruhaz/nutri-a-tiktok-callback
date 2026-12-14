@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "batchWeek": "2026-12-14",
+  "media": [
+    {
+      "path": "tiktok-media/weekly-2026-12-14-cheese-stuffed-mushrooms-v1-tiktok-1080.jpg",
+      "sha256": "97182ce5c43c6d9661304963fae63d79031aada426ff1962eb5b954bd6912c47",
+      "bytes": 167059
+    },
+    {
+      "path": "tiktok-media/weekly-2026-12-15-herbs-instead-of-salt-v1.mp4",
+      "sha256": "9d332429fc5e9dbe451bc7377df5dd473a2bc32ab89c2f6731b94785b67ca91b",
+      "bytes": 132662
+    },
+    {
+      "path": "tiktok-media/weekly-2026-12-16-blueberry-walnut-porridge-v1-tiktok-1080.jpg",
+      "sha256": "f475acd49c689ae4d4012f780e0d9a8076443c4a93ffdb424ed696329ef1d788",
+      "bytes": 150327
+    },
+    {
+      "path": "tiktok-media/weekly-2026-12-17-water-at-hand-v1.mp4",
+      "sha256": "50a1b7efda3705754f92be27282c8df9b50a5bd6f08d85474af275fda5671458",
+      "bytes": 138414
+    },
+    {
+      "path": "tiktok-media/weekly-2026-12-18-oven-potato-wedges-ketchup-v1-tiktok-1080.jpg",
+      "sha256": "e30194fa10262355b7b5514eb894bed280fb80a0535e3484277be93d7606dcb1",
+      "bytes": 190456
+    },
+    {
+      "path": "tiktok-media/weekly-2026-12-19-unhurried-home-cooking-v1.mp4",
+      "sha256": "109fd4e18ccf68a9db20110e995242126bc54e67bea4e131880026353c0936f1",
+      "bytes": 164556
+    },
+    {
+      "path": "tiktok-media/weekly-2026-12-20-berry-yogurt-pancakes-v1.mp4",
+      "sha256": "ff66c8460acdf04251022861e80829963236abc1254d0a1a770adb5866cdd271",
+      "bytes": 147952
+    }
+  ]
+}
