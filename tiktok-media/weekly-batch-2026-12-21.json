@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "batchWeek": "2026-12-21",
+  "media": [
+    {
+      "path": "tiktok-media/weekly-2026-12-21-creamy-fusilli-v1-tiktok-1080.jpg",
+      "sha256": "2802d64e3c01e345b6f54aa628c4be4aa50167b2ea2b661f66efdfc13045f645",
+      "bytes": 160805
+    },
+    {
+      "path": "tiktok-media/weekly-2026-12-22-seasonal-spice-pairing-v1.mp4",
+      "sha256": "e8403fe436f1d81cb0491b23e6e9a1ff43afe01b62f77370449144534e8fb5eb",
+      "bytes": 196882
+    },
+    {
+      "path": "tiktok-media/weekly-2026-12-23-crispy-chicken-cabbage-v1-tiktok-1080.jpg",
+      "sha256": "8ba8c6492109822f1bbed47f0ba5c00679c0f1614f57833753540d8adb048067",
+      "bytes": 180540
+    },
+    {
+      "path": "tiktok-media/weekly-2026-12-24-christmas-table-together-v1.mp4",
+      "sha256": "262c85ef22a549f2817352b1b8ba50825f69c18957b24a7c2ce8d8222d409f17",
+      "bytes": 150101
+    },
+    {
+      "path": "tiktok-media/weekly-2026-12-25-lemon-salmon-grilled-vegetables-v1-tiktok-1080.jpg",
+      "sha256": "6955447f77276235668225b15c75cab28d53992905df60fb6c0097e3301d610a",
+      "bytes": 174514
+    },
+    {
+      "path": "tiktok-media/weekly-2026-12-26-holiday-leftover-reuse-v1.mp4",
+      "sha256": "82b9491673375ae22f4f6cd337017ed0d33c57a05c634f43bcfea1be522f09d7",
+      "bytes": 172634
+    },
+    {
+      "path": "tiktok-media/weekly-2026-12-27-tomato-spinach-gnocchi-v1.mp4",
+      "sha256": "09505d3351910bbf2d2043e1463074be47452de080397b135aecda3a8e30d5c3",
+      "bytes": 170693
+    }
+  ]
+}
