@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "batchWeek": "2026-12-28",
+  "media": [
+    {
+      "path": "tiktok-media/weekly-2026-12-28-herb-cheese-penne-v1-tiktok-1080.jpg",
+      "sha256": "a42f40a010e679010ce61ee2251e42f2933ff43220b3f3593890ef6c8d6d9771",
+      "bytes": 213630
+    },
+    {
+      "path": "tiktok-media/weekly-2026-12-29-pantry-pasta-staples-v1.mp4",
+      "sha256": "2f9e48bfa1b7aa931adee12d18dde72fbb1435b2a1acc7aaf689562b9d365f61",
+      "bytes": 163380
+    },
+    {
+      "path": "tiktok-media/weekly-2026-12-30-roasted-zucchini-bites-v1-tiktok-1080.jpg",
+      "sha256": "d33b12812af9bdd52dd3f3097d86ad658700bec8deb881c64adfab4829500c44",
+      "bytes": 162514
+    },
+    {
+      "path": "tiktok-media/weekly-2026-12-31-year-end-meal-planning-v1.mp4",
+      "sha256": "e942fc0d6d483f5bb1b9f575ace746677066f1cdfe345976b7ffde6ee626aaf4",
+      "bytes": 159642
+    },
+    {
+      "path": "tiktok-media/weekly-2027-01-01-new-year-lentils-onion-v1-tiktok-1080.jpg",
+      "sha256": "ff0dfd0b2154166113e25cf88f462e7b9c2d432b12da0b44970f626c174e30d0",
+      "bytes": 171160
+    },
+    {
+      "path": "tiktok-media/weekly-2027-01-03-apple-granola-yogurt-glass-v1.mp4",
+      "sha256": "6f054d144335cd346746f2cf7b14f2bca6b52b9feb51b42d59de63a627633a64",
+      "bytes": 105530
+    }
+  ]
+}
