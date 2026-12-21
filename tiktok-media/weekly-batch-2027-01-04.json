@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "batchWeek": "2027-01-04",
+  "media": [
+    {
+      "path": "tiktok-media/weekly-2027-01-04-tomato-basil-fusilli-v1-tiktok-1080.jpg",
+      "sha256": "71e64280d4a6d9df8b76558b0f1e29c247f1d28125b2add023ca3adfa5b3f311",
+      "bytes": 152144
+    },
+    {
+      "path": "tiktok-media/weekly-2027-01-05-breakfast-topping-variety-v1.mp4",
+      "sha256": "7f05cfca4161062601f3174f047b63720f2706240ea74f749f1f5fcd51acad9f",
+      "bytes": 155700
+    },
+    {
+      "path": "tiktok-media/weekly-2027-01-06-golden-potato-croquettes-v1-tiktok-1080.jpg",
+      "sha256": "b63353ec5eadc1f6e1b142d516d7d0746ac14eaa296d1da23faf0696bf72cfc3",
+      "bytes": 172238
+    },
+    {
+      "path": "tiktok-media/weekly-2027-01-07-varied-lunch-components-v1.mp4",
+      "sha256": "775069c04b2f673af187f9dc851e751dc6840c6ecccc0628c34ce0ffec8e3b57",
+      "bytes": 135773
+    },
+    {
+      "path": "tiktok-media/weekly-2027-01-08-shrimp-almond-green-salad-v1-tiktok-1080.jpg",
+      "sha256": "df4ef93e27b015b29a4c05f48883a965ff05d09c12752ff4e70598506a6946e9",
+      "bytes": 173171
+    },
+    {
+      "path": "tiktok-media/weekly-2027-01-09-market-colorful-produce-v1.mp4",
+      "sha256": "e1a277b3da180dcad040d9d11f3ec83ded238ac1fdcda7ee657b241e91fe72c0",
+      "bytes": 292860
+    },
+    {
+      "path": "tiktok-media/weekly-2027-01-10-chocolate-berry-pancakes-v1.mp4",
+      "sha256": "7eb95934e8b3426e66dfd587e3c2a21e5d00b3e3998fc8cc299be7b07d0a62ea",
+      "bytes": 118054
+    }
+  ]
+}
